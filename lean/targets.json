@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-025104-2724-HalfDensityOfDecreasingLargestPrimeFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "15ecbb5e84d5b74bd2d14390a73547018f873a42e828ea65d13b356fff41f1c5",
+      "source": {
+        "revision": "3ca128e77a15950e1f3d047071885c6cd8bea82f",
+        "path": "README.md",
+        "sha256": "7a24b987597ac9982cf015e75e26148387f62df7bf658dc9508fb2e0e29567b2",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 1, final paragraph before Theorem 1, the sentence beginning In fact, we cannot even prove.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed the conjecture. OpenAI gave the ordinary natural-density proof in Corollary 1.2 and Section 11.4 of its September 24, 2026 preprint and formalized both strict orderings at the cited commit. / 埃尔德什和波默兰斯提出猜想。OpenAI 在 2026 年 9 月 24 日预印本的推论 1.2 和第 11.4 节给出自然密度证明，并在所引提交中形式化两种严格方向。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the set of integers $n\\ge2$ for which $P(n)>P(n+1)$ have natural density one half? Equivalently, is\n$$\n \\lim_{x\\to\\infty}\\frac{\\#\\{n\\in\\mathbb N:2\\le n\\le x,\\ P(n)>P(n+1)\\}}{x}=\\frac12?\n$$",
+          "title": "Half density for decreasing largest prime factors of consecutive integers",
+          "value": "The target pins down the ordinary half-density of a local order statistic of the largest prime factor and preserves the direction used in the original paper."
+        },
+        "zh": {
+          "statement": "满足 $P(n)>P(n+1)$ 的整数 $n\\ge2$ 是否具有二分之一的自然密度？也就是\n$$\n \\lim_{x\\to\\infty}\\frac{\\#\\{n\\in\\mathbb N:2\\le n\\le x,\\ P(n)>P(n+1)\\}}{x}=\\frac12\n$$\n是否成立？",
+          "title": "相邻整数的最大素因子降序出现的自然密度为一半",
+          "value": "固定最大素因子的相邻次序统计及其二分之一自然密度，并保留原刊的比较方向。"
+        }
+      }
+    }
+  }
 }
