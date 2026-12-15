@@ -15,14 +15,14 @@
       "state": "preparing",
       "target_digest": "15ecbb5e84d5b74bd2d14390a73547018f873a42e828ea65d13b356fff41f1c5",
       "source": {
-        "revision": "36bff2a2032ac65a3806c067ed4835d2c33f9274",
+        "revision": "c0811e0ba1fd83790cb506c2cc6b79efcf195989",
         "path": "README.md",
-        "sha256": "47d47023fc022821010e1d30d472ced60a1c3ac5c183659b9110f69362c1a12f",
+        "sha256": "dc760f1e87b5f6c327e470f672dc622f3ad85ea7bc90743ee2ef86ffb431582f",
         "authors": [
           "Paul Erdős",
           "Carl Pomerance"
         ],
-        "locator": "Section 1, final paragraph before Theorem 1, the sentence beginning In fact, we cannot even prove.",
+        "locator": "Printed p. 311, Section 1, the paragraph before Theorem 1 containing the sentence beginning In fact, we cannot even prove.",
         "prior_credit": "Paul Erdős and Carl Pomerance posed the conjecture. OpenAI gave the ordinary natural-density proof in Corollary 1.2 and Section 11.4 of its September 24, 2026 preprint and formalized both strict orderings at the cited commit. / 埃尔德什和波默兰斯提出猜想。OpenAI 在 2026 年 9 月 24 日预印本的推论 1.2 和第 11.4 节给出自然密度证明，并在所引提交中形式化两种严格方向。"
       },
       "reading": {
