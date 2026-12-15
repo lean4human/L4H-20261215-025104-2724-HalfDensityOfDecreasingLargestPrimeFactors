@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "整数截点计入右端，非整数截点使用向下取整。严格比较排除相等，零和一不属于计数范围。",
+      "clause": "en-density",
+      "conclusion": "严格降序谓词在 Lean 写成 Nat.maxPrimeFac (n + 1) < Nat.maxPrimeFac n。除以实数截点后的极限为实数二分之一。",
+      "definitions": "Nat.maxPrimeFac 给出 n 和 n+1 的最大素因子，Set.ncard 计数，再将自然数基数转成实数。",
+      "dependencies": "目标使用固定 Mathlib 的 Nat.maxPrimeFac、Nat.floor、Set.Icc、Set.ncard 和实数上的 Filter.Tendsto。",
+      "hypotheses": "Set.Icc 从二起并包含 floor x。实数截点在 atTop 下最终为正，原问没有额外数论假设。",
+      "nonvacuity": "n=3 时 P(3)=3 大于 P(4)=2，n=2 时比较失败。自然密度是待证结论，未作为假设加入。",
+      "quantifiers": "计数遍历区间内全部自然数 n，实数截点 x 按 atTop 趋于正无穷。命题无外层自由参数。",
+      "scope_and_credit": "本条对应 Erdős 和 Pomerance 在原刊第 311 页提出的降序猜想。OpenAI 后续对两方向的解答独立登记。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "截点低于二时区间为空。整数右端点被计入，实数截点三点五对应整数上界三。",
+      "clause": "en-definitions",
+      "conclusion": "这些定义固定分子取样范围和实数分母，代入严格降序谓词后得到题面所写的自然密度表达式。",
+      "definitions": "相交集合只留下满足谓词的区间成员，Set.ncard 对它计数。实数归一化使用截点 x。",
+      "dependencies": "计数依赖 Mathlib 的有限自然数区间、自然数取整和集合基数。取极限使用实数滤子。",
+      "hypotheses": "区间下界二落实原刊对最大素因子的定义。充分大的实数截点为正，此条件由极限方向保证。",
+      "nonvacuity": "取 n=3 且 x=3.5 时，样本同时满足降序谓词和计数范围。定义没有通过额外假设排除这些样本。",
+      "quantifiers": "局部函数 density 以自然数谓词和实数截点为参数。整数样本 n 至少为二，其后继仍在原定义域中。",
+      "scope_and_credit": "中英文假设保留了原刊的最大素因子定义和样本起点，后续书面及形式化解答均单列引文。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "整数截点计入右端，非整数截点使用向下取整。严格比较排除相等，零和一不属于计数范围。",
+      "clause": "zh-density",
+      "conclusion": "严格降序谓词在 Lean 写成 Nat.maxPrimeFac (n + 1) < Nat.maxPrimeFac n。除以实数截点后的极限为实数二分之一。",
+      "definitions": "Nat.maxPrimeFac 给出 n 和 n+1 的最大素因子，Set.ncard 计数，再将自然数基数转成实数。",
+      "dependencies": "目标使用固定 Mathlib 的 Nat.maxPrimeFac、Nat.floor、Set.Icc、Set.ncard 和实数上的 Filter.Tendsto。",
+      "hypotheses": "Set.Icc 从二起并包含 floor x。实数截点在 atTop 下最终为正，原问没有额外数论假设。",
+      "nonvacuity": "n=3 时 P(3)=3 大于 P(4)=2，n=2 时比较失败。自然密度是待证结论，未作为假设加入。",
+      "quantifiers": "计数遍历区间内全部自然数 n，实数截点 x 按 atTop 趋于正无穷。命题无外层自由参数。",
+      "scope_and_credit": "本条对应 Erdős 和 Pomerance 在原刊第 311 页提出的降序猜想。OpenAI 后续对两方向的解答独立登记。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "截点低于二时区间为空。整数右端点被计入，实数截点三点五对应整数上界三。",
+      "clause": "zh-definitions",
+      "conclusion": "这些定义固定分子取样范围和实数分母，代入严格降序谓词后得到题面所写的自然密度表达式。",
+      "definitions": "相交集合只留下满足谓词的区间成员，Set.ncard 对它计数。实数归一化使用截点 x。",
+      "dependencies": "计数依赖 Mathlib 的有限自然数区间、自然数取整和集合基数。取极限使用实数滤子。",
+      "hypotheses": "区间下界二落实原刊对最大素因子的定义。充分大的实数截点为正，此条件由极限方向保证。",
+      "nonvacuity": "取 n=3 且 x=3.5 时，样本同时满足降序谓词和计数范围。定义没有通过额外假设排除这些样本。",
+      "quantifiers": "局部函数 density 以自然数谓词和实数截点为参数。整数样本 n 至少为二，其后继仍在原定义域中。",
+      "scope_and_credit": "中英文假设保留了原刊的最大素因子定义和样本起点，后续书面及形式化解答均单列引文。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6a05cd86c361cd3d66f13746b0030dcb85a69f83220933788b3b9e8c7a126a6d",
+  "repository": "lean4human/L4H-20261215-025104-2724-HalfDensityOfDecreasingLargestPrimeFactors",
+  "reviewer_operation": "site-review-2NU0EFHDZTllEZp__KwXGaVnDvro4oi874mWERves-Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "PDF 第 1 张为印刷第 311 页。第 1 节开头定义至少为二的整数的最大素因子，定理 1 前一句提出严格降序的自然密度为二分之一。两语题面与 Lean 同时保留定义域、严格方向、普通计数归一化和极限值。文中相邻的定理 1 和更一般的联合分布猜想是各自独立的陈述。",
+  "source_digest": "dc760f1e87b5f6c327e470f672dc622f3ad85ea7bc90743ee2ef86ffb431582f",
+  "target_id": "proposition"
+}
