@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "15ecbb5e84d5b74bd2d14390a73547018f873a42e828ea65d13b356fff41f1c5",
       "source": {
-        "revision": "3ca128e77a15950e1f3d047071885c6cd8bea82f",
+        "revision": "36bff2a2032ac65a3806c067ed4835d2c33f9274",
         "path": "README.md",
-        "sha256": "7a24b987597ac9982cf015e75e26148387f62df7bf658dc9508fb2e0e29567b2",
+        "sha256": "47d47023fc022821010e1d30d472ced60a1c3ac5c183659b9110f69362c1a12f",
         "authors": [
           "Paul Erdős",
           "Carl Pomerance"
