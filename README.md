@@ -9,7 +9,7 @@ $$
 
 ## Source or original work
 
-Erdős Problem 371. Paul Erdős and Carl Pomerance, Aequationes Mathematicae 17 (1978). Section 1, final paragraph before Theorem 1, the sentence beginning In fact, we cannot even prove.
+Erdős Problem 371. Paul Erdős and Carl Pomerance, Aequationes Mathematicae 17 (1978). Printed p. 311, Section 1, the paragraph before Theorem 1 containing the sentence beginning In fact, we cannot even prove.
 
 ## Definitions and assumptions
 
@@ -19,11 +19,11 @@ For each integer $n\ge 2$, let $P(n)$ be its largest prime factor. The cut-off $
 
 Authors: Paul Erdős, Carl Pomerance
 
-Location: Section 1, final paragraph before Theorem 1, the sentence beginning In fact, we cannot even prove.
+Location: Printed p. 311, Section 1, the paragraph before Theorem 1 containing the sentence beginning In fact, we cannot even prove.
 
 Paul Erdős and Carl Pomerance posed the conjecture. OpenAI gave the ordinary natural-density proof in Corollary 1.2 and Section 11.4 of its September 24, 2026 preprint and formalized both strict orderings at the cited commit. / 埃尔德什和波默兰斯提出猜想。OpenAI 在 2026 年 9 月 24 日预印本的推论 1.2 和第 11.4 节给出自然密度证明，并在所引提交中形式化两种严格方向。
 
-Previous manuscript commit: `3ca128e77a15950e1f3d047071885c6cd8bea82f`
+Previous manuscript commit: `36bff2a2032ac65a3806c067ed4835d2c33f9274`
 
 ## 中文题名
 
@@ -43,7 +43,7 @@ $$
 
 ## 中文来源说明
 
-Erdős Problem 371。保罗·埃尔德什、卡尔·波默兰斯，Aequationes Mathematicae 第 17 卷（1978）。第 1 节定理 1 前最后一段，起句为 In fact, we cannot even prove。
+Erdős 第 371 题。保罗·埃尔德什、卡尔·波默兰斯，Aequationes Mathematicae 第 17 卷（1978）。印刷第 311 页，第 1 节定理 1 前包含 In fact, we cannot even prove 的段落。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
